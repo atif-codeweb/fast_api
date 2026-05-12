@@ -1,0 +1,23 @@
+echo "# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+myenv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+*.pem
+*key*.txt
+
+# Uploads
+uploads/
+
+# Docker volumes
+mysql_data/
+" > .gitignore
